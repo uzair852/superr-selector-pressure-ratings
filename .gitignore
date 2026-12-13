@@ -1,0 +1,15 @@
+# Competition data: provided by Rajasthan Royals for SupeRR Selector Season 2 only.
+# It must not be shared or published, so it is never committed.
+data/
+
+# Intermediate and result tables are the data pack ball by ball (with added columns).
+outputs/*.csv
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
